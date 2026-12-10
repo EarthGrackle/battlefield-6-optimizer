@@ -1,0 +1,16 @@
+battlefield-6
+battlefield-6-windows
+battlefield-6-offline
+battlefield-6-tool
+optimizer
+performance
+config-optimizer
+fps
+battlefield-6-graphics-settings
+battlefield-6-performance-presets
+battlefield-6-config-tweaker
+battlefield-6-optimizer
+battlefield-6-optimizer-windows
+battlefield-6-presets-gpu-tier
+battlefield-6-cache-cleanup
+battlefield-6-process-priority
